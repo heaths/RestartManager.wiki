@@ -4,7 +4,7 @@ This PowerShell module provides access to the Windows Restart Manager. You can u
 * [[Examples]]
 * Commands
   * [[Get-RestartManagerProcess]]
-  * [[Register-RestartManagerProcess]]
+  * [[Register-RestartManagerResource]]
   * [[Restart-RestartManagerProcess]]
   * [[Start-RestartManagerSession]]
   * [[Stop-RestartManagerProcess]]
