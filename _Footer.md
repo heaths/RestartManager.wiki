@@ -1,0 +1,1 @@
+_Copyright (c) 2017 Heath Stewart. See the [LICENSE.txt](https://github.com/heaths/RestartManager/blob/master/LICENSE.txt) file in the project root for more information._
