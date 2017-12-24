@@ -125,5 +125,5 @@ Accept wildcard characters: False
 
 
 ## RELATED LINKS
-* [Get-RestartManagerProcess](Get-RestartManagerProcess)
+* [[Get-RestartManagerProcess]]
 * [RmRegisterResource](https://msdn.microsoft.com/library/windows/desktop/aa373663.aspx)
