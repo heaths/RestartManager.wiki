@@ -41,5 +41,5 @@ Accept wildcard characters: False
 ### RestartManager.ProcessInfo
 
 ## RELATED LINKS
-* [Register-RestartManagerResource](Register-RestartManagerResource)
+* [[Register-RestartManagerResource]]
 * [RmGetList](https://msdn.microsoft.com/library/windows/desktop/aa373661.aspx)
