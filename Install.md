@@ -9,11 +9,11 @@ Using [PowerShellGet](http://go.microsoft.com/fwlink/?LinkID=760387) is the easi
 First make sure you have the NuGet provider installed. This only needs to be done once, so if you have already used PowerShellGet to install modules you likely do not need to do this again.
 
 ```powershell
-# Administrative privileges required
+# Elevation required
 Install-PackageProvider NuGet -Force
 ```
 
-Once you do that, you can install the latest release.
+Once you do that, you can install the [latest release](https://www.powershellgallery.com/packages/RestartManager).
 
 ```powershell
 # For the current user; no elevation required
