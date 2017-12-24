@@ -67,7 +67,7 @@ Accept wildcard characters: False
 ```
 
 ## RELATED LINKS
-* [Get-RestartManagerProcess](Get-RestartManagerProcess)
-* [Restart-RestartManagerProcess](Restart-RestartManagerProcess)
+* [[Get-RestartManagerProcess]]
+* [[Restart-RestartManagerProcess]]
 * [RmShutdown](https://msdn.microsoft.com/library/windows/desktop/aa373667.aspx)
 * [RegisterApplicationRestart](https://msdn.microsoft.com/library/windows/desktop/aa373347.aspx)
