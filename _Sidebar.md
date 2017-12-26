@@ -1,4 +1,5 @@
 * [[Install]]
+* [[Examples]]
 * Commands
   * [[Get-RestartManagerProcess]]
   * [[Register-RestartManagerResource]]
